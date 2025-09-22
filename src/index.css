@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+@custom-variant dark (&:where(.dark, .dark *));
+
+body {
+  font-family: 'Quicksand', sans-serif;
+}
+
+/* 🔥 Animasi marquee scroll kiri */
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Utility class untuk marquee */
+.animate-scroll-left {
+  display: flex;
+  animation: scroll-left 30s linear infinite;
+}
